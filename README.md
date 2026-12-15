@@ -3,7 +3,8 @@ I build games, tools and self-hosted apps. Python, with local ML (CLIP search, f
 ### Featured
 
 - [**nethealth**](https://github.com/Aussietin/nethealth): a terminal network-health monitor. Live Textual TUI, per-target DNS, ping, HTTP and SSL checks, on-demand traceroute, an in-app speed test and history reports. MIT.
-- [**PhotoSync**](https://github.com/Aussietin/PhotoSync): a self-hosted photo library with optional local CLIP search, optional on-device face grouping and duplicate detection. Runs on my own server, offline after a one-time model download. MIT.
+- [**tray-indicators**](https://github.com/Aussietin/tray-indicators): a tiny harness for Windows system-tray status lights. Write one `poll()` function and get the icon rendering, right-click menu and change toasts. MIT.
+- [**crewbelt-guard**](https://github.com/Aussietin/crewbelt-guard): a free MIT hook for Claude Code that blocks `pkill -f`, `pgrep -f` and `killall -r`, so parallel agents don't kill each other's processes.
 
 ### Games and other work
 
